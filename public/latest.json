@@ -1,0 +1,11 @@
+{
+  "version": "0.2.0",
+  "notes": "Pafta v0.2.0",
+  "pub_date": "2026-12-13T18:37:31Z",
+  "platforms": {
+    "windows-x86_64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUQUlUek4wWTVEOWRRL24wcFZFajBMbEx2OUJEQU4wNGpjbGVDeXA3dmEyajdxVHNZeStDdlJ6eVVERmZhYTRTcStKclhQVzNQZ3hqeXY4bVNYTSt0d3RvcTBDcXMyMndVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MTg3MDUxCWZpbGU6UGFmdGFfMC4yLjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMi4wCmpJcllpSkhHVHNWQStmM2xXVjl3L0piVHhCQnZrWklLNkNhRlBWWEtTUFhrdlFmdncvQXhPNHovWWVQckpLK3NkQ0FWK0FQZG5wbzl4T1JUNndTYUN3PT0K",
+      "url": "https://pafta.ceneyra.com/Pafta-0.2.0-windows-x86_64-setup.exe"
+    }
+  }
+}
